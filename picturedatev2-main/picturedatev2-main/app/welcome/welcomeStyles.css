@@ -1,0 +1,96 @@
+
+
+  .numbermove {
+    animation: numbermoveanim 2s infinite ease-in-out;
+  }
+
+    @keyframes numbermoveanim {
+        0% {
+        transform: translateY(0);
+        }
+        50% {
+        transform: translateY(-3px);
+        }
+        100% {
+        transform: translateY(0);
+        }
+    }
+  
+  /* .bodyclazz {
+    background-color: #0e0e0e;
+  } */
+  
+  .aurora {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(
+      circle,
+      rgba(56, 189, 248, 0.8) 0%,
+      rgba(0, 0, 255, 0) 70%
+    );
+    border-radius: 50%;
+    opacity: 0.7;
+    animation: move-aurora 8s infinite ease-in-out;
+    filter: blur(50px);
+    z-index: 19;
+  }
+  .aurora1 {
+    top: 20%;
+    left: 15%;
+    animation-delay: 0s;
+  }
+
+  .aurora2 {
+    top: 50%;
+    left: 40%;
+    animation-delay: 2s;
+  }
+
+  .aurora3 {
+    top: 30%;
+    left: 70%;
+    animation-delay: 4s;
+  }
+
+  .aurora4 {
+    top: 80%;
+    left: 25%;
+    animation-delay: 6s;
+  }
+
+  .aurora5 {
+    top: 75%;
+    left: 75%;
+    animation-delay: 8s;
+  }
+
+  .aurora6 {
+    top: 272%;
+    left: 77%;
+    animation-delay: 8s;
+  }
+
+  .aurora7 {
+    top: 322%;
+    left: 2%;
+    animation-delay: 8s;
+  }
+
+  /* Animation for movement */
+  @keyframes move-aurora {
+    0% {
+      transform: translateY(-30px) scale(0.8);
+      opacity: 0.7;
+    }
+
+    50% {
+      transform: translateY(30px) scale(1.2);
+      opacity: 1;
+    }
+
+    100% {
+      transform: translateY(-30px) scale(0.8);
+      opacity: 0.7;
+    }
+  }

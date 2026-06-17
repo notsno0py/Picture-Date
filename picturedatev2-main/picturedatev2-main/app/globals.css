@@ -1,0 +1,187 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+@layer components {
+  .filterblue {
+    filter: invert(51%) sepia(86%) saturate(3212%) hue-rotate(162deg)
+      brightness(95%) contrast(101%);
+  }
+  .filterred {
+    filter: invert(17%) sepia(97%) saturate(6775%) hue-rotate(2deg)
+      brightness(96%) contrast(117%);
+  }
+  .filterorange {
+    filter: invert(71%) sepia(92%) saturate(4205%) hue-rotate(358deg)
+      brightness(99%) contrast(108%);
+  }
+  .filtersky400 {
+    filter: invert(68%) sepia(64%) saturate(2265%) hue-rotate(167deg)
+      brightness(99%) contrast(97%);
+  }
+  .filtergreen500 {
+    filter: invert(63%) sepia(34%) saturate(956%) hue-rotate(89deg)
+      brightness(92%) contrast(92%);
+  }
+  .filtergreen {
+    filter: invert(53%) sepia(30%) saturate(6574%) hue-rotate(86deg)
+      brightness(132%) contrast(112%);
+  }
+  .filtergold {
+    filter: invert(67%) sepia(78%) saturate(786%) hue-rotate(358deg)
+      brightness(101%) contrast(106%);
+  }
+  .filtergreen2 {
+    filter: invert(77%) sepia(14%) saturate(6131%) hue-rotate(58deg)
+      brightness(81%) contrast(97%);
+  }
+  .flip {
+    -webkit-transform: scaleX(-1);
+    transform: scaleX(-1);
+  }
+
+  .gold {
+    background: radial-gradient(
+        ellipse farthest-corner at right bottom,
+        #fedb37 0%,
+        #fdb931 8%,
+        #cc951f 30%,
+        #b68a24 40%,
+        transparent 80%
+      ),
+      radial-gradient(
+        ellipse farthest-corner at left top,
+        #ffffb3 0%,
+        #ffffac 8%,
+        #d1b464 25%,
+        #ac811e 62.5%,
+        #7e601a 100%
+      );
+  }
+
+  .silver {
+    background: radial-gradient(
+        ellipse farthest-corner at right bottom,
+        #e0e0e0 0%,
+        #d6d6d6 8%,
+        #b0b0b0 30%,
+        #9c9c9c 40%,
+        transparent 80%
+      ),
+      radial-gradient(
+        ellipse farthest-corner at left top,
+        #f5f5f5 0%,
+        #e6e6e6 8%,
+        #c0c0c0 25%,
+        #a0a0a0 62.5%,
+        #808080 100%
+      );
+  }
+
+  .bronze {
+    background: radial-gradient(
+        ellipse farthest-corner at right bottom,
+        #cd7f32 0%,
+        #c47028 8%,
+        #a45f20 30%,
+        #8c4d1c 40%,
+        transparent 80%
+      ),
+      radial-gradient(
+        ellipse farthest-corner at left top,
+        #e3b27b 0%,
+        #dba569 8%,
+        #b87c45 25%,
+        #8f5a2e 62.5%,
+        #6f4423 100%
+      );
+  }
+
+  .fade {
+    animation: fade 500ms ease-in-out;
+  }
+
+  @keyframes fade {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+
+  .fadebottom {
+    --mask: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 1) 0,
+        rgba(0, 0, 0, 1) 90%,
+        rgba(0, 0, 0, 0) 98%,
+        rgba(0, 0, 0, 0) 0
+      )
+      100% 50% / 100% 100% repeat-x;
+    -webkit-mask: var(--mask);
+    mask: var(--mask);
+  }
+
+  .fadetop {
+    --mask: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 40%,
+        rgba(0, 0, 0, 1) 80%,
+        rgba(0, 0, 0, 1) 100%,
+        rgba(0, 0, 0, 0) 0
+      )
+      100% 50% / 100% 100% repeat-x;
+    -webkit-mask: var(--mask);
+    mask: var(--mask);
+  }
+
+  .fadeboth {
+    --mask: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0,
+        rgba(0, 0, 0, 1) calc(50%),
+        rgba(0, 0, 0, 0) 100%,
+        rgba(0, 0, 0, 0) 0
+      )
+      100% 50% / 100% 100% repeat-x;
+    -webkit-mask: var(--mask);
+    mask: var(--mask);
+  }
+
+  /* .playerenter {
+        animation: playerenter 500ms ease-in-out;
+  }
+
+  @keyframes playerenter {
+      0% {
+          transform: translateY(100%);
+      }
+      100% {
+          transform: translateY(0);
+      }
+  } */
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Nunito", "Noto Color Emoji";
+}
